@@ -1,0 +1,44 @@
+CREATE DATABASE IF NOT EXISTS mvc_auth
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_unicode_ci;
+
+USE mvc_auth;
+
+CREATE TABLE IF NOT EXISTS users (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(120) NOT NULL,
+    username VARCHAR(80) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    role VARCHAR(40) NOT NULL DEFAULT 'user',
+    created_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS app_logs (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    level VARCHAR(20) NOT NULL,
+    message VARCHAR(255) NOT NULL,
+    context LONGTEXT NULL,
+    ip_address VARCHAR(45) NULL,
+    user_id BIGINT UNSIGNED NULL,
+    created_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+    INDEX app_logs_level_index (level),
+    INDEX app_logs_user_id_index (user_id),
+    CONSTRAINT app_logs_user_id_foreign
+        FOREIGN KEY (user_id) REFERENCES users(id)
+        ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS rate_limits (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    rate_key CHAR(64) NOT NULL UNIQUE,
+    action VARCHAR(60) NOT NULL,
+    identity_value VARCHAR(190) NOT NULL,
+    attempts INT UNSIGNED NOT NULL DEFAULT 0,
+    window_started_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+    blocked_until TIMESTAMP NULL DEFAULT NULL,
+    created_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    INDEX rate_limits_action_index (action),
+    INDEX rate_limits_blocked_until_index (blocked_until)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

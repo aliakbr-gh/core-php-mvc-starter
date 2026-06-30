@@ -1,0 +1,230 @@
+[2026-06-30 18:06:52] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 18:06:52] ERROR: Database log failed {"error":"SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)"}
+[2026-06-30 18:07:25] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 18:08:10] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 18:20:51] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 18:20:53] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:04:33] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:05:14] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:22] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:23] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:23] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:41] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:41] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:41] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:43] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:05:46] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/register","method":"GET","path":"/register"}
+[2026-06-30 19:05:59] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/register","method":"POST","path":"/register"}
+[2026-06-30 19:05:59] INFO: User registered {"ip":"::1","user_id":null,"url":"/mvc/register","registered_user_id":1,"username":"ali","role":"user"}
+[2026-06-30 19:05:59] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:06:10] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:06:10] INFO: User logged in {"ip":"::1","user_id":1,"url":"/mvc/login","username":"ali"}
+[2026-06-30 19:06:10] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:06:15] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/change-password","method":"GET","path":"/change-password"}
+[2026-06-30 19:06:17] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/logout","method":"GET","path":"/logout"}
+[2026-06-30 19:06:17] INFO: User logged out {"ip":"::1","user_id":1,"url":"/mvc/logout"}
+[2026-06-30 19:06:17] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:06:24] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:06:24] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:07:00] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:07:00] INFO: User logged in {"ip":"::1","user_id":1,"url":"/mvc/login","username":"ali"}
+[2026-06-30 19:07:00] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:55] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:55] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:55] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:55] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:55] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:55] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:55] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:56] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:56] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:56] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:56] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:56] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:56] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:56] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:56] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:57] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:57] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:57] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:57] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:57] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:57] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:57] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:57] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:58] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:58] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:58] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:58] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:58] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:58] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:58] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:58] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:59] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:59] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:59] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:59] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:59] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:59] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:07:59] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:00] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:00] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:00] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:00] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:00] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:00] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:00] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:01] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:01] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:01] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:01] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:01] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:01] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:02] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:02] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:02] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:02] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:02] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:02] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:02] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:02] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:03] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:03] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:03] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:03] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:03] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:03] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:04] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:04] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:04] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:04] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:04] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:05] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:05] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:05] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:05] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:05] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:05] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:05] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:06] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:06] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:06] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:06] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:06] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:06] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:06] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/","method":"GET","path":"/"}
+[2026-06-30 19:08:12] INFO: Request received {"ip":"::1","user_id":1,"url":"/mvc/logout","method":"GET","path":"/logout"}
+[2026-06-30 19:08:12] INFO: User logged out {"ip":"::1","user_id":1,"url":"/mvc/logout"}
+[2026-06-30 19:08:12] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:14] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:14] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:14] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:14] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:15] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:16] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:16] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:19] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:19] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:19] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:22] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:22] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:22] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:24] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:24] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:24] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:25] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:25] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:25] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:26] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:26] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:26] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:28] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:28] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:28] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:29] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:29] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:29] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:31] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:31] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:31] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:32] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:32] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:32] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:33] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:33] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:33] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:34] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:34] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:34] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:36] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:36] WARNING: Rate limit exceeded {"ip":"::1","user_id":null,"url":"/mvc/login","action":"login","identity":"sadsad","blocked_until":"2026-06-30 19:10:36"}
+[2026-06-30 19:08:36] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"sadsad"}
+[2026-06-30 19:08:36] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:37] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:37] WARNING: Blocked by rate limiter {"ip":"::1","user_id":null,"url":"/mvc/login","action":"login","identity":"sadsad","retry_after":119}
+[2026-06-30 19:08:37] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:38] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:38] WARNING: Blocked by rate limiter {"ip":"::1","user_id":null,"url":"/mvc/login","action":"login","identity":"sadsad","retry_after":118}
+[2026-06-30 19:08:38] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:39] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:39] WARNING: Blocked by rate limiter {"ip":"::1","user_id":null,"url":"/mvc/login","action":"login","identity":"sadsad","retry_after":117}
+[2026-06-30 19:08:39] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:08:41] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:08:41] WARNING: Blocked by rate limiter {"ip":"::1","user_id":null,"url":"/mvc/login","action":"login","identity":"sadsad","retry_after":115}
+[2026-06-30 19:08:41] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:04] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:05] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:05] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:06] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:06] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:06] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:16] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:16] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:16] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:17] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:18] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:18] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:19] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:19] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:19] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:20] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:21] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:21] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:22] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:22] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:22] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:23] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:24] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:24] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:25] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:25] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:25] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:33] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:33] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:33] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:34] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:35] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:35] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:35] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:36] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:36] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:37] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:37] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:37] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:38] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:39] WARNING: Rate limit exceeded {"ip":"::1","user_id":null,"url":"/mvc/login","action":"login","identity":"Ali","blocked_until":"2026-06-30 19:11:39"}
+[2026-06-30 19:09:39] WARNING: Failed login attempt {"ip":"::1","user_id":null,"url":"/mvc/login","username":"Ali"}
+[2026-06-30 19:09:39] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
+[2026-06-30 19:09:45] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"POST","path":"/login"}
+[2026-06-30 19:09:45] WARNING: Blocked by rate limiter {"ip":"::1","user_id":null,"url":"/mvc/login","action":"login","identity":"Ali","retry_after":114}
+[2026-06-30 19:09:45] INFO: Request received {"ip":"::1","user_id":null,"url":"/mvc/login","method":"GET","path":"/login"}
